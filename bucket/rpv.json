@@ -1,12 +1,12 @@
 {
-    "version": "2026.12.11",
+    "version": "0.2.1",
     "description": "Local anime video player in Rust and Vulkan without FFmpeg, with GPU 2x restoration that preserves film grain and camera-pan interpolation",
     "homepage": "https://pedronalis.github.io/rpv/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pedronalis/rpv/releases/download/v2026.12.11/rpv-windows-x86_64.zip",
-            "hash": "7919a01aba53ea47ad8baa5c429ac2863349bed3e93876276f7474b2eb162d71"
+            "url": "https://github.com/pedronalis/rpv/releases/download/v0.2.1/rpv-windows-x86_64.zip",
+            "hash": "3c2d4ada05ab31197d342dca2af9ac8ebdfcd657f390947510b79a923ff1fa88"
         }
     },
     "extract_dir": "rpv",
