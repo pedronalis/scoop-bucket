@@ -1,33 +1,35 @@
 {
-  "version": "0.4.0",
-  "description": "Local video player for movies, series and anime in Rust and Vulkan, no FFmpeg, with GPU compression cleanup that keeps the grain, 2x anime redraw and frame interpolation",
-  "homepage": "https://pedronalis.github.io/rpv/",
-  "license": "GPL-3.0-or-later",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/pedronalis/rpv/releases/download/v0.4.0/rpv-windows-x86_64.zip",
-      "hash": "66fd447fd8cb95939ce544b2a005fcfdca891b684afba5ca28563d2be3e05e54"
-    }
-  },
-  "extract_dir": "rpv",
-  "bin": "bin\\rpv.exe",
-  "shortcuts": [
-    [
-      "bin\\rpv.exe",
-      "rpv"
-    ]
-  ],
-  "checkver": {
-    "github": "https://github.com/pedronalis/rpv"
-  },
-  "autoupdate": {
+    "version": "0.5.0",
+    "description": "Local video player for movies, series and anime in Rust and Vulkan, no FFmpeg, with GPU compression cleanup that keeps the grain, 2x anime redraw and frame interpolation",
+    "homepage": "https://pedronalis.github.io/rpv/",
+    "license": "GPL-3.0-or-later",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/pedronalis/rpv/releases/download/v$version/rpv-windows-x86_64.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/pedronalis/rpv/releases/download/v0.4.0/rpv-windows-x86_64.zip",
+            "hash": "66fd447fd8cb95939ce544b2a005fcfdca891b684afba5ca28563d2be3e05e54"
+        }
     },
-    "hash": {
-      "url": "https://github.com/pedronalis/rpv/releases/download/v$version/SHA256SUMS.txt"
-    }
-  }
+    "extract_dir": "rpv",
+    "bin": "bin\\rpv.exe",
+    "shortcuts": [
+        [
+            "bin\\rpv.exe",
+            "rpv"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/pedronalis/rpv"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/pedronalis/rpv/releases/download/v$version/rpv-windows-x86_64.zip"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/pedronalis/rpv/releases/download/v$version/SHA256SUMS.txt"
+        }
+    },
+    "url": "https://github.com/pedronalis/rpv/releases/download/v0.5.0/rpv-windows-x86_64.zip",
+    "hash": "52423573c17a2c459b5ec0ed797b7f067be9c55505aed625368d2c132ffe405d"
 }
